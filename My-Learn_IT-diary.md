@@ -9,7 +9,7 @@ Plan for this week:
 --> was not as easy as I thought it would be. I have received some useful links form Sabela. But none of the tutorial-authors designed it for someone who really has no experience in coding (e.g. if you press enter after writing something, you expect that something will change on the screen. If nothing happens - you think that something went wrong. And during installation of Git on my computer "nothing" was often a good sign... Please, write about that dear tutorial-author :))  
 But, finally, I have successfully installed everything.   
 
-- learn hot to draw diagrams
+- learn how to draw diagrams
 
 - start going through Java tutorial
 
