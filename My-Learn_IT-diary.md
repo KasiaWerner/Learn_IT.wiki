@@ -11,18 +11,18 @@ After an intensive e-mail exchange, I have met (via Skype of course) my mentor -
 But, finally, I have successfully installed everything.  
 
 * useful links:
-http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1
-http://rogerdudler.github.io/git-guide/ 
+**http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1
+**http://rogerdudler.github.io/git-guide/ 
 
 ###WEEK 2###
 
 - learn how to draw diagrams
 
 * useful links: 
-http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/
+**http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/
 
 - start going through Java tutorial
 
 * useful links: 
-http://www.learnjavaonline.org/en/Hello%2C_World!
-https://docs.oracle.com/javase/tutorial/getStarted/application/
+**http://www.learnjavaonline.org/en/Hello%2C_World!
+**https://docs.oracle.com/javase/tutorial/getStarted/application/
