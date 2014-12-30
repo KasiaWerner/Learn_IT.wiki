@@ -29,3 +29,8 @@ useful links:
 useful links: 
 * http://www.learnjavaonline.org/en/Hello%2C_World!
 * https://docs.oracle.com/javase/tutorial/getStarted/application/
+
+###WEEKS 3 - 6###
+** Basics are totally important in trying to learn programming language.
+Best Java tutorial (Thank you Sabela!!):
+https://www.udacity.com/course/cs046
