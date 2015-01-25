@@ -34,3 +34,9 @@ useful links:
 ** Basics are totally important in trying to learn programming language.
 Best Java tutorial (Thank you Sabela!!):
 https://www.udacity.com/course/cs046
+
+###WEEKS ...###
+
+- learned how to use "for" loop
+- what is the difference between static and non-static methods
+- reading Java documentation
